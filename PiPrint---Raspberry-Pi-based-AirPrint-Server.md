@@ -104,3 +104,7 @@ You now need to set up the AirPrint announcement via the Avahi Daemon. TJFontain
 After the reboot, AirPrint should be working!
 
 ppd file for Brother QL-580N: [Brother QL-580N](https://github.com/illwieckz/debian_copyist_brother/blob/master/material/sources/cupswrapper-ql580n-src-1.1.1-1/ppd/brother_ql580n_printer_en.ppd)
+
+ppd file for Brother HL-4050CDN: [Brother HL-4050CDN](http://www.openprinting.org/printer/Brother/Brother-HL-4050CDN)
+
+For the Brother HL-2270DW printer, use the HL-1250 driver.
